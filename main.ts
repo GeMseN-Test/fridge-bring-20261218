@@ -1,9 +1,10 @@
 // Bring the most people to the bounties you make on make.fun
 // Edition bounty-entrants-daily-20261217-0000, closes 20 Dec 2026 07:00 WIB.
-// Two sponsored bounties are named in BOUNTY.json: the pizza slice
-// one-liner and the fridge at midnight one-liner. make.fun counts
-// their distinct counted entrants in its own database; this program
-// only checks the list shape and copies it to the output folder.
+//
+// BOUNTY.json names two sponsored bounties by gemsen: the last pizza
+// slice one-liner and the fridge at midnight one-liner. make.fun counts
+// their distinct counted entrants in its own database, each person once
+// across both. This program only validates the list and copies it out.
 
 import { copyFileSync, mkdirSync, readFileSync } from "node:fs";
 import { join } from "node:path";
